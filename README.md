@@ -16,7 +16,7 @@ I build data-driven and AI-powered solutions that transform complex data into ac
 
 </div>  
 
-## IBM — Data & AI Engineering Intern
+## IBM — Data & ML/AI Engineering Intern
 
 - Building enterprise data pipelines using IBM Watsonx.data, AI-enabled analytics workflows using IBM watsonx Orchestrate and watsonx.ai, intelligent automation solutions, and agentic systems that help demonstrate how data can be prepared, governed, integrated, and automated to support business outcomes.
 
