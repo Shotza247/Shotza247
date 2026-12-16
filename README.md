@@ -89,6 +89,12 @@ I am an early-career engineer working at the intersection of **enterprise data p
 
 <img src="Sequence_MCP.png" width="85%" />
 
+<br/><br/>
+
+**🤖 AI Coding Agent Workflow & Harness Engineering(BM Bob: Agent Harness & Sequence Map)** — Event-driven hooks, reusable Skills, context-aware orchestration, automated testing, verification loops and audit logging for reliable AI-assisted development.
+
+<img width="85%" alt="Gemini_Generated_Image_1r8r8z1r8r8z1r8r" src="https://github.com/user-attachments/assets/ef4490c3-43c8-4143-84f8-94e3c3b607c1" />
+
 </div>
 
 ### 🧪 Machine Learning Foundations
